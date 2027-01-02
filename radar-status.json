@@ -1,23 +1,23 @@
 {
-  "updated_at": "2027-01-02T00:24:56.506543+00:00",
+  "updated_at": "2027-01-02T06:54:08.857004+00:00",
   "sources": [
     {
       "name": "OpenAI",
       "type": "primary",
       "url": "https://openai.com/news/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "8912ed0e178b886084a8eaefd2c0e1fb6072c29bb0bf9f8698cc3b169aff0597"
+      "content_hash": "59ea147aa2dbe143b46982ef8098cc607caff2d09f105fe0efbec7ce7add2a01"
     },
     {
       "name": "Google",
       "type": "primary",
       "url": "https://blog.google/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
-      "changed": true,
+      "changed": false,
       "http_status": 200,
       "content_hash": "c783f7e7b7f2554c493034bda34290cbebdc2203bbc7908d8702627f390cdd3b"
     },
@@ -25,47 +25,47 @@
       "name": "Microsoft",
       "type": "primary",
       "url": "https://www.microsoft.com/pt-br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "0e213d0315a35ec591f631709ba08effc4edf41dc2cca6fccd0211de65561ac9"
+      "content_hash": "535b7a638117d016fbc77fc63ab684e07301a008bc9fb85d3c6342954b5969d5"
     },
     {
       "name": "Apple",
       "type": "primary",
       "url": "https://www.apple.com/br/newsroom/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
-      "changed": false,
+      "changed": true,
       "http_status": 200,
-      "content_hash": "7db044d28fafdaae03cc6bf5fa432cb3292582cb89f92c9e746219c05c90c82c"
+      "content_hash": "a70b09b5876434568d606afcd5c5ab78f1693360fd3e7eca3f4ba3cfc593851a"
     },
     {
       "name": "Meta",
       "type": "primary",
       "url": "https://about.fb.com/br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "4e3d8980135e4737dcf2de6d37bb753e389b08d772d6015b5652b6ca319d882f"
+      "content_hash": "afb3185c5b9750d4643d864de265b0b1f0c9247a360563de8472c985d95d84fe"
     },
     {
       "name": "Anthropic",
       "type": "primary",
       "url": "https://www.anthropic.com/news",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "8ed3b49901e24acc6418fd2beca4a544d7afe9ee6fd49d88ba060ce3683290b5"
+      "content_hash": "ffe80da353343b0f319ee0df231040dd610c2a6aed8b4acc1b23a5a5a4ddcd01"
     },
     {
       "name": "NVIDIA",
       "type": "primary",
       "url": "https://nvidianews.nvidia.com/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": false,
       "http_status": 200,
@@ -75,38 +75,37 @@
       "name": "Samsung",
       "type": "primary",
       "url": "https://news.samsung.com/br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
-      "status": "erro",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
+      "status": "ok",
       "changed": false,
-      "http_status": null,
-      "content_hash": null,
-      "error": "TimeoutError"
+      "http_status": 200,
+      "content_hash": "c72ac7685353673746185d8a33d8ae63905014cc7ce2ec911ddf08931b8c0655"
     },
     {
       "name": "Xiaomi",
       "type": "primary",
       "url": "https://www.mi.com/br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "4c783d1d6b418562ad30deeffd725185269854ce264310909d0b7819761006f8"
+      "content_hash": "0a9a1b7fa5e611767a42143211c80f1e867fd7071695e603ccfc4e4ecda0d7e2"
     },
     {
       "name": "Anatel",
       "type": "primary",
       "url": "https://apps.anatel.gov.br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
-      "changed": false,
+      "changed": true,
       "http_status": 200,
-      "content_hash": "937c85cf326862e50e7f075f2294326729a20a6f629a69969531f6234aee7f10"
+      "content_hash": "13098bb0eda78c9f3084e1b24d45679d04f9becae1adc5266fe4daf76d861d4a"
     },
     {
       "name": "TSMC",
       "type": "primary",
       "url": "https://www.tsmc.com/english/news",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "erro",
       "changed": false,
       "http_status": null,
@@ -117,17 +116,17 @@
       "name": "Qualcomm",
       "type": "primary",
       "url": "https://www.qualcomm.com/news",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "38832b2882f5ca2b3a3b79dc02145a0b1b956cee06cb2a524ba8524c13763c5f"
+      "content_hash": "f656bbbccfb6366bcda4974e4173945d6b3c2fc3046716e26c623522b16a3d25"
     },
     {
       "name": "CISA Brasil",
       "type": "primary",
       "url": "https://site.cisa.org.br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "erro",
       "changed": false,
       "http_status": null,
@@ -138,39 +137,39 @@
       "name": "Canaltech",
       "type": "comparison",
       "url": "https://canaltech.com.br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "8d0075378c64916fc85045a03c5cd996fa7f3be5ba0d5bb3d5840e6367add26f"
+      "content_hash": "f951c8e875dd4597fadd6f2a234b67f50701ee256e071f53eb2d50669d764b2d"
     },
     {
       "name": "TecMundo",
       "type": "comparison",
       "url": "https://www.tecmundo.com.br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "89f949206d9cc4d0e9bb89ea7a8b1b97e5320e2829b1b20ab272602f8a2fea4f"
+      "content_hash": "fb514c88fb3eed2e0cfda82d56897997d8a6cda78074636f1dfbcc69f0fe0ead"
     },
     {
       "name": "Olhar Digital",
       "type": "comparison",
       "url": "https://olhardigital.com.br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "eb62eeeedc997e19a3daee7c454dddbe060c0b60ef56233645859d119b93d65e"
+      "content_hash": "5e7b1a2d084bd1d0a7f4a3f3984a9cfba5f048965608b7ccdc7e9dc90611cf26"
     },
     {
       "name": "TudoCelular",
       "type": "comparison",
       "url": "https://www.tudocelular.com/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
-      "changed": true,
+      "changed": false,
       "http_status": 200,
       "content_hash": "95d401615511225d59037ccc01b9d9506ad037f9d55ead154417fae2e829cbd6"
     },
@@ -178,11 +177,11 @@
       "name": "Tecnoblog",
       "type": "comparison",
       "url": "https://tecnoblog.net/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "839987c827bc79c0d53247cd01695d929b8788692d70693413915b66a9cd87a3"
+      "content_hash": "8c15f7dcd7dd412fc125535e37876d332f36ba56f9d929f09dd03ae1a0580db1"
     }
   ],
   "sources_by_name": {
@@ -190,19 +189,19 @@
       "name": "OpenAI",
       "type": "primary",
       "url": "https://openai.com/news/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "8912ed0e178b886084a8eaefd2c0e1fb6072c29bb0bf9f8698cc3b169aff0597"
+      "content_hash": "59ea147aa2dbe143b46982ef8098cc607caff2d09f105fe0efbec7ce7add2a01"
     },
     "Google": {
       "name": "Google",
       "type": "primary",
       "url": "https://blog.google/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
-      "changed": true,
+      "changed": false,
       "http_status": 200,
       "content_hash": "c783f7e7b7f2554c493034bda34290cbebdc2203bbc7908d8702627f390cdd3b"
     },
@@ -210,47 +209,47 @@
       "name": "Microsoft",
       "type": "primary",
       "url": "https://www.microsoft.com/pt-br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "0e213d0315a35ec591f631709ba08effc4edf41dc2cca6fccd0211de65561ac9"
+      "content_hash": "535b7a638117d016fbc77fc63ab684e07301a008bc9fb85d3c6342954b5969d5"
     },
     "Apple": {
       "name": "Apple",
       "type": "primary",
       "url": "https://www.apple.com/br/newsroom/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
-      "changed": false,
+      "changed": true,
       "http_status": 200,
-      "content_hash": "7db044d28fafdaae03cc6bf5fa432cb3292582cb89f92c9e746219c05c90c82c"
+      "content_hash": "a70b09b5876434568d606afcd5c5ab78f1693360fd3e7eca3f4ba3cfc593851a"
     },
     "Meta": {
       "name": "Meta",
       "type": "primary",
       "url": "https://about.fb.com/br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "4e3d8980135e4737dcf2de6d37bb753e389b08d772d6015b5652b6ca319d882f"
+      "content_hash": "afb3185c5b9750d4643d864de265b0b1f0c9247a360563de8472c985d95d84fe"
     },
     "Anthropic": {
       "name": "Anthropic",
       "type": "primary",
       "url": "https://www.anthropic.com/news",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "8ed3b49901e24acc6418fd2beca4a544d7afe9ee6fd49d88ba060ce3683290b5"
+      "content_hash": "ffe80da353343b0f319ee0df231040dd610c2a6aed8b4acc1b23a5a5a4ddcd01"
     },
     "NVIDIA": {
       "name": "NVIDIA",
       "type": "primary",
       "url": "https://nvidianews.nvidia.com/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": false,
       "http_status": 200,
@@ -260,38 +259,37 @@
       "name": "Samsung",
       "type": "primary",
       "url": "https://news.samsung.com/br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
-      "status": "erro",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
+      "status": "ok",
       "changed": false,
-      "http_status": null,
-      "content_hash": null,
-      "error": "TimeoutError"
+      "http_status": 200,
+      "content_hash": "c72ac7685353673746185d8a33d8ae63905014cc7ce2ec911ddf08931b8c0655"
     },
     "Xiaomi": {
       "name": "Xiaomi",
       "type": "primary",
       "url": "https://www.mi.com/br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "4c783d1d6b418562ad30deeffd725185269854ce264310909d0b7819761006f8"
+      "content_hash": "0a9a1b7fa5e611767a42143211c80f1e867fd7071695e603ccfc4e4ecda0d7e2"
     },
     "Anatel": {
       "name": "Anatel",
       "type": "primary",
       "url": "https://apps.anatel.gov.br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
-      "changed": false,
+      "changed": true,
       "http_status": 200,
-      "content_hash": "937c85cf326862e50e7f075f2294326729a20a6f629a69969531f6234aee7f10"
+      "content_hash": "13098bb0eda78c9f3084e1b24d45679d04f9becae1adc5266fe4daf76d861d4a"
     },
     "TSMC": {
       "name": "TSMC",
       "type": "primary",
       "url": "https://www.tsmc.com/english/news",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "erro",
       "changed": false,
       "http_status": null,
@@ -302,17 +300,17 @@
       "name": "Qualcomm",
       "type": "primary",
       "url": "https://www.qualcomm.com/news",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "38832b2882f5ca2b3a3b79dc02145a0b1b956cee06cb2a524ba8524c13763c5f"
+      "content_hash": "f656bbbccfb6366bcda4974e4173945d6b3c2fc3046716e26c623522b16a3d25"
     },
     "CISA Brasil": {
       "name": "CISA Brasil",
       "type": "primary",
       "url": "https://site.cisa.org.br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "erro",
       "changed": false,
       "http_status": null,
@@ -323,39 +321,39 @@
       "name": "Canaltech",
       "type": "comparison",
       "url": "https://canaltech.com.br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "8d0075378c64916fc85045a03c5cd996fa7f3be5ba0d5bb3d5840e6367add26f"
+      "content_hash": "f951c8e875dd4597fadd6f2a234b67f50701ee256e071f53eb2d50669d764b2d"
     },
     "TecMundo": {
       "name": "TecMundo",
       "type": "comparison",
       "url": "https://www.tecmundo.com.br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "89f949206d9cc4d0e9bb89ea7a8b1b97e5320e2829b1b20ab272602f8a2fea4f"
+      "content_hash": "fb514c88fb3eed2e0cfda82d56897997d8a6cda78074636f1dfbcc69f0fe0ead"
     },
     "Olhar Digital": {
       "name": "Olhar Digital",
       "type": "comparison",
       "url": "https://olhardigital.com.br/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "eb62eeeedc997e19a3daee7c454dddbe060c0b60ef56233645859d119b93d65e"
+      "content_hash": "5e7b1a2d084bd1d0a7f4a3f3984a9cfba5f048965608b7ccdc7e9dc90611cf26"
     },
     "TudoCelular": {
       "name": "TudoCelular",
       "type": "comparison",
       "url": "https://www.tudocelular.com/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
-      "changed": true,
+      "changed": false,
       "http_status": 200,
       "content_hash": "95d401615511225d59037ccc01b9d9506ad037f9d55ead154417fae2e829cbd6"
     },
@@ -363,17 +361,17 @@
       "name": "Tecnoblog",
       "type": "comparison",
       "url": "https://tecnoblog.net/",
-      "checked_at": "2027-01-02T00:24:56.506543+00:00",
+      "checked_at": "2027-01-02T06:54:08.857004+00:00",
       "status": "ok",
       "changed": true,
       "http_status": 200,
-      "content_hash": "839987c827bc79c0d53247cd01695d929b8788692d70693413915b66a9cd87a3"
+      "content_hash": "8c15f7dcd7dd412fc125535e37876d332f36ba56f9d929f09dd03ae1a0580db1"
     }
   },
   "summary": {
     "total": 18,
-    "ok": 15,
-    "errors": 3,
+    "ok": 16,
+    "errors": 2,
     "changed": 12,
     "news_found": 120,
     "automatic_publication": false
